@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         LinuxDo 便捷脚本
 // @namespace    https://linux.do/
-// @version      2.0.12
+// @version      2.1.0
 // @license      MIT
 // @description  在 LINUX DO 与 IDC Flare 提供 Base64 选中解码、帖子链接复制与 Obsidian 首帖快照保存功能。
 // @author       Fashion
